@@ -2,7 +2,7 @@
 
 A macro-free, formula-driven quantitative backtesting and live execution workbook built in Microsoft Excel. The model evaluates a **3-Pair Moving Average (MA) Ensemble** with volatility-adjusted position sizing, a **10% rebalance buffer**, and a **25% hard drawdown circuit breaker** across a 5-year rolling window of daily crypto data (`BTC-USD` and `SHIB-USD`).
 
-Explore live workbook here. https://1drv.ms/x/c/0af3c8225952b7ae/IQBdL9Dt8l_kS5tEb9U9xlimAU-nfBW1mcH1fhE9p1hhwdI?e=bgQCFP
+[Explore live workbook here.](https://1drv.ms/x/c/0af3c8225952b7ae/IQBdL9Dt8l_kS5tEb9U9xlimAU-nfBW1mcH1fhE9p1hhwdI?e=bgQCFP)
 
 ## Key Features & Architecture
 
